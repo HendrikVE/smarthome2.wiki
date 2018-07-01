@@ -38,6 +38,6 @@ Dieser Abschnitt basiert auf die [Anleitung von der openHAB-Community](https://c
 6. kopiere aus dem Ressourcen Bereich die Settings für Openhab
 7. Datasource in Grafana angeben (default login: "admin:admin")
 
-Schritte 3-6 werden vom fabric Script abgedeckt.
+Schritte 3-7 werden vom Fabric Script abgedeckt.
 
 
